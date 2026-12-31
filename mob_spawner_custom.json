@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "dimmobspawners:block/mob_spawner_custom"
+    },
+    "powered=true": {
+      "model": "dimmobspawners:block/mob_spawner_custom"
+    }
+  }
+}

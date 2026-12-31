@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dimmobspawners:mob_spawner_normal",
+    "dimmobspawners:mob_spawner_custom",
+    "dimmobspawners:mob_spawner_all"
+  ]
+}

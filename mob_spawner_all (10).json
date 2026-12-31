@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "GRG",
+    "NSC",
+    "GRG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "N": {
+      "item": "dimmobspawners:mob_spawner_normal"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "C": {
+      "item": "dimmobspawners:mob_spawner_custom"
+    }
+  },
+  "result": {
+    "id": "dimmobspawners:mob_spawner_all",
+    "count": 1
+  }
+}
